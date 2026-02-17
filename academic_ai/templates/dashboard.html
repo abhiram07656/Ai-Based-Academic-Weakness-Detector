@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="glass-card">
+    <h1>Performance Analysis</h1>
+
+    <div class="score-box">
+        <p>📘 Math: {{ math }}</p>
+        <p>📗 Physics: {{ physics }}</p>
+        <p>📙 Chemistry: {{ chemistry }}</p>
+    </div>
+
+    <div class="result-box">
+        <h2>⚠ Weak Subject:</h2>
+        <h1 class="highlight">{{ result }}</h1>
+    </div>
+
+    <a href="/" class="back-btn">Analyze Again</a>
+</div>
+
+</body>
+</html>

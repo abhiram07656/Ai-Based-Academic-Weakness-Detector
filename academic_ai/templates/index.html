@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Academic AI Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="glass-card">
+    <h1>AI Academic Weakness Detector</h1>
+
+    <form action="/predict" method="POST">
+        <input type="number" name="math" placeholder="Math Marks" required>
+        <input type="number" name="physics" placeholder="Physics Marks" required>
+        <input type="number" name="chemistry" placeholder="Chemistry Marks" required>
+        <button type="submit">Analyze Performance</button>
+    </form>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
